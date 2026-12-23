@@ -1,0 +1,26 @@
+{
+  "layers": [
+    {
+      "type": "Slash",
+      "color": "#eb45ff",
+      "size": 80,
+      "rotation": 0,
+      "density": 55,
+      "glow": 65,
+      "speed": 1,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "type": "Storm",
+      "color": "#886aff",
+      "size": 80,
+      "rotation": 0,
+      "density": 55,
+      "glow": 65,
+      "speed": 1,
+      "x": 0,
+      "y": 0
+    }
+  ]
+}

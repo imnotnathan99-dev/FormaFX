@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forma FX</title>
+<link rel="icon" href="icon.webp">
+<link rel="stylesheet" href="style.css">
+<body>
+<main id="home">
+<header><img src="icon.webp" alt="">Forma FX <span class="spacer"></span><button onclick="guide()" data-i="spark">MCP</button></header>
+<section>
+<canvas id="planet" width="980" height="510"></canvas>
+<h1>Forma <em>FX</em></h1>
+<small>VISUAL EFFECTS STUDIO</small>
+<button class="primary" data-i="plus" onclick="start([layer()])">New project</button>
+<button id="resume" hidden data-i="play" onclick="restore()">Resume project</button>
+<button data-i="folder" onclick="importer()">Open project</button>
+</section>
+<footer>1.0 &nbsp; / &nbsp; @imnotnathan99</footer>
+</main>
+<main hidden id="editor">
+<header>
+<button aria-label="Home" onclick="homePage()" data-i="home"></button>
+<strong>Forma <em>FX</em></strong><span class="spacer"></span>
+<button aria-label="Undo" id="undo" onclick="back()" data-i="undo"></button>
+<button data-i="spark" onclick="guide()">MCP</button>
+<button class="primary" data-i="export" onclick="exportsMenu()">Export</button>
+</header>
+<div id="scene">
+<div id="stage"><canvas width="640" height="640" id="preview"></canvas></div>
+<nav><button id="play" aria-label="Pause" onclick="toggle()"></button><input aria-label="Time" id="clock" type="range" min="0" max="1999" value="0"><output id="stamp"></output>
+<button data-i="grid" aria-label="Background" onclick="el('stage').classList.toggle('grid')"></button></nav>
+</div>
+<aside>
+<div class="bar"><b>Layers</b><span class="spacer"></span><button data-i="trash" aria-label="Delete layer" id="trash" onclick="removeLayer()"></button><button data-i="plus" onclick="add()">Add layer</button></div>
+<div id="stack"></div>
+<div id="presets"></div>
+<div id="palette"><input type="color" id="tint" aria-label="Custom color"></div>
+<div id="controls"></div>
+</aside>
+</main>
+<dialog id="panel"><div class="bar"><b id="heading"></b><span class="spacer"></span><button onclick="el('panel').close()" data-i="close" aria-label="Close"></button></div><div id="body"></div></dialog>
+<div id="toast" hidden></div>
+<script src="engine.js"></script>
+<script src="saturn.js"></script>
+<script src="app.js"></script>
+</body></html>
